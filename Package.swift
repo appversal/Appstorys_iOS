@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppStorys_iOS",
-            url: "https://github.com/appversal/Appstorys_iOS/releases/download/5.0.4/AppStorys_iOS.xcframework.zip",
-            checksum: "207586d8102039ee3e3d9e60810ae8864df3f886bffec3172caf87b3503c1c3c"
+            url: "https://github.com/appversal/Appstorys_iOS/releases/download/5.0.5/AppStorys_iOS.xcframework.zip",
+            checksum: "44b9afe765ec9d1f3b2a76dbc32998007be5978755a98fc4aef16a13bd2a52f7"
         ),
     ]
 )
